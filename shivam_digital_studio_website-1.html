@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shivam Digital Studio creates modern, responsive websites and creative digital designs for businesses across India.">
+<title>Shivam Digital Studio | Design • Develop • Grow</title>
+<style>
+:root{--bg:#080817;--panel:#111128;--text:#f7f5ff;--muted:#b8b4cc;--purple:#8b5cf6;--blue:#4f8cff;--line:#292644}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:radial-gradient(circle at 80% 0%,#21104b 0,transparent 34%),var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#080817eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2px}.logo{width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,var(--purple),var(--blue));display:grid;place-items:center;font-size:23px;font-weight:900}
+.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px}
+.links{display:flex;gap:20px;font-size:14px;color:var(--muted)}.links a:hover{color:white}
+.btn{display:inline-block;padding:12px 19px;border-radius:12px;background:linear-gradient(120deg,var(--purple),#5b6cff);font-weight:700;border:0;color:white;cursor:pointer}
+.btn.outline{background:transparent;border:1px solid #7655cf}
+.hero{padding:76px 0 62px;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
+.tag{display:inline-block;padding:6px 12px;border:1px solid #59418d;border-radius:99px;color:#d7c8ff;font-size:12px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.08;margin:18px 0}.grad{background:linear-gradient(90deg,#c4a5ff,#6fa8ff);background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:17px;max-width:580px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.preview{background:linear-gradient(145deg,#19143a,#10152b);border:1px solid #42336d;border-radius:24px;padding:25px;box-shadow:0 25px 80px #542b9b30}
+.browser{border:1px solid #403866;border-radius:14px;overflow:hidden;background:#0a0b1c}.dots{padding:10px;background:#17152d;color:#a99acb;font-size:12px}.mock{padding:25px 18px;min-height:220px}.mock h2{font-size:27px;line-height:1.15;margin:8px 0}.mock p{color:var(--muted);font-size:13px}
+.mockcards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}.mockcards span{padding:12px 5px;text-align:center;background:#191735;border-radius:9px;font-size:11px;color:#d8ceff}
+section{padding:58px 0}.section-head{text-align:center;margin-bottom:30px}.section-head h2{font-size:34px;margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#15142c,#101020);border:1px solid var(--line);border-radius:17px;padding:22px}.ico{font-size:26px}.card h3{margin:10px 0 5px}.card p{color:var(--muted);font-size:14px;margin:0}
+.price{font-size:26px;font-weight:800;margin:12px 0}.price small{font-size:12px;color:var(--muted);font-weight:400}
+ul{padding-left:18px;color:var(--muted);font-size:14px}.plan{position:relative}.plan.featured{border-color:#8b5cf6;box-shadow:0 0 30px #8b5cf620}.ribbon{font-size:11px;color:#d9caff}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{padding:18px;border-left:2px solid var(--purple);background:#121126;border-radius:0 12px 12px 0}.step b{display:block;margin-bottom:5px}.step span{color:var(--muted);font-size:13px}
+.portfolio-note{border:1px dashed #66539b;border-radius:16px;padding:25px;text-align:center;color:var(--muted)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contactbox{background:#13122a;border:1px solid var(--line);border-radius:18px;padding:24px}.contactbox p{color:var(--muted)}
+input,textarea{width:100%;padding:13px;margin:7px 0 12px;border:1px solid #393454;border-radius:10px;background:#09091a;color:white;font:inherit}textarea{min-height:100px;resize:vertical}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px;text-align:center}
+.wa{position:fixed;right:18px;bottom:18px;background:#20bd68;color:#07170d;padding:13px 17px;border-radius:99px;font-weight:800;box-shadow:0 8px 30px #0008;z-index:8}
+@media(max-width:760px){.links{display:none}.hero{grid-template-columns:1fr;padding:55px 0 35px}.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr}.section-head h2{font-size:28px}}
+@media(max-width:440px){.grid{grid-template-columns:1fr}.mockcards{grid-template-columns:1fr}.mockcards span{padding:8px}.hero{gap:24px}.preview{padding:13px}.actions .btn{width:100%;text-align:center}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home"><span class="logo">S</span><span>SHIVAM DIGITAL STUDIO<small>DESIGN • DEVELOP • GROW</small></span></a>
+<div class="links"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></div>
+<a class="btn" href="#contact">Get a Quote</a>
+</nav></div></header>
+<main>
+<div class="wrap hero" id="home">
+<div><span class="tag">YOUR DIGITAL GROWTH PARTNER</span><h1>Build Your Dream <span class="grad">Website</span> With Us.</h1>
+<p class="lead">We design clean, modern and mobile-friendly websites that help small businesses build trust and grow online.</p>
+<div class="actions"><a class="btn" href="#contact">Start Your Project →</a><a class="btn outline" href="#services">Explore Services</a></div></div>
+<div class="preview"><div class="browser"><div class="dots">● ● ● &nbsp; shivamdigitalstudio.in</div><div class="mock"><span class="tag">CREATIVE DIGITAL STUDIO</span><h2>Make your business<br><span class="grad">stand out online.</span></h2><p>Websites • Landing Pages • Creative Designs</p><div class="mockcards"><span>Business Sites</span><span>Portfolio</span><span>Creative Design</span></div></div></div></div>
+</div>
+<section id="services"><div class="wrap"><div class="section-head"><h2>Our Services</h2><p>Simple digital solutions for growing businesses.</p></div>
+<div class="grid">
+<div class="card"><div class="ico">🌐</div><h3>Business Website</h3><p>Professional website for shops, service providers and small businesses.</p></div>
+<div class="card"><div class="ico">👨‍💻</div><h3>Portfolio Website</h3><p>Personal websites for students, creators and freelancers.</p></div>
+<div class="card"><div class="ico">🚀</div><h3>Landing Page</h3><p>Focused pages for promotions, products and lead generation.</p></div>
+<div class="card"><div class="ico">🍽️</div><h3>Restaurant Website</h3><p>Menu, location, timings and enquiry links in one place.</p></div>
+<div class="card"><div class="ico">🎨</div><h3>Social Media Designs</h3><p>Promotional posts, banners and simple brand graphics.</p></div>
+<div class="card"><div class="ico">🛠️</div><h3>Website Updates</h3><p>Content changes, image updates and basic maintenance.</p></div>
+</div></div></section>
+<section id="pricing"><div class="wrap"><div class="section-head"><h2>Starting Packages</h2><p>Clear starting prices. Final quote depends on project scope.</p></div>
+<div class="grid">
+<div class="card plan"><span class="ribbon">STARTER</span><h3>Landing Page</h3><div class="price">₹1,499 <small>/ starting</small></div><ul><li>Single page</li><li>Mobile responsive layout</li><li>Contact / WhatsApp link</li><li>One revision round</li></ul><a class="btn outline" href="#contact">Enquire Now</a></div>
+<div class="card plan featured"><span class="ribbon">POPULAR</span><h3>Business Website</h3><div class="price">₹4,999 <small>/ starting</small></div><ul><li>Up to 5 sections/pages</li><li>Mobile responsive layout</li><li>Contact links and enquiry form</li><li>Two revision rounds</li></ul><a class="btn" href="#contact">Enquire Now</a></div>
+<div class="card plan"><span class="ribbon">GROWTH</span><h3>Portfolio Website</h3><div class="price">₹1,999 <small>/ starting</small></div><ul><li>About and skills sections</li><li>Projects showcase</li><li>Mobile responsive layout</li><li>One revision round</li></ul><a class="btn outline" href="#contact">Enquire Now</a></div>
+</div><p style="color:var(--muted);font-size:12px;text-align:center;margin-top:16px">Domain, hosting, paid tools, advanced features and ongoing maintenance are quoted separately. Prices are introductory estimates.</p></div></section>
+<section id="portfolio"><div class="wrap"><div class="section-head"><h2>Portfolio</h2><p>Demo work will be added here as projects are completed.</p></div><div class="portfolio-note"><strong>Our work is growing!</strong><br>Restaurant demo • Business demo • Personal portfolio<br><small>Please ask for current demo links before placing an order.</small></div></div></section>
+<section><div class="wrap"><div class="section-head"><h2>How We Work</h2><p>A simple and transparent process.</p></div><div class="steps">
+<div class="step"><b>01. Discuss</b><span>Understand your business and requirements.</span></div>
+<div class="step"><b>02. Plan</b><span>Agree on pages, features, timeline and price.</span></div>
+<div class="step"><b>03. Design</b><span>Build and share a preview for feedback.</span></div>
+<div class="step"><b>04. Launch</b><span>Final payment, handover and launch support.</span></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><h2>Let's Build Something Great</h2><p>Tell us what you need. We will get back to you.</p></div>
+<div class="contact"><div class="contactbox"><h3>Shivam Digital Studio</h3><p>Web Design • Digital Solutions • Creative Services</p><p>Serving clients online across India.</p><p><b>WhatsApp:</b> Add your business number before publishing.</p><p><b>Email:</b> Add your business email before publishing.</p></div>
+<div class="contactbox"><form id="leadForm"><label>Your Name</label><input id="name" required placeholder="Enter your name"><label>Service Required</label><input id="service" required placeholder="e.g. Business Website"><label>Project Details</label><textarea id="details" placeholder="Tell us about your project"></textarea><button class="btn" type="submit">Send Enquiry on WhatsApp</button></form></div></div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Shivam Digital Studio. All rights reserved.<br>Design • Develop • Grow</div></footer>
+<a class="wa" id="waLink" href="#contact" aria-label="Contact on WhatsApp">WhatsApp</a>
+<script>
+// IMPORTANT: Replace the placeholder below with your WhatsApp number including country code, digits only.
+// Example for India: 919876543210
+const WHATSAPP_NUMBER = "917017286630";
+document.getElementById("year").textContent = new Date().getFullYear();
+function openWhatsApp(message){
+ if(WHATSAPP_NUMBER.includes("X")){alert("Please add your WhatsApp number in the website code first.");return;}
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank");
+}
+document.getElementById("waLink").addEventListener("click",e=>{e.preventDefault();openWhatsApp("Hello Shivam Digital Studio, I want to enquire about your services.");});
+document.getElementById("leadForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const message=`Hello Shivam Digital Studio!%0AName: ${document.getElementById("name").value}%0AService: ${document.getElementById("service").value}%0ADetails: ${document.getElementById("details").value}`;
+ openWhatsApp(decodeURIComponent(message));
+});
+</script>
+</body></html>
